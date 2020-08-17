@@ -1,0 +1,7 @@
+Welcome to the PrimateAuditoryStimulus wiki!
+
+O projeto consiste em determinar se os saguis podem ser treinados para utilizar uma caixa operante. O algoritmo apresentado consiste em treinar os saguis para tocar um mecanismo (barra) da caixa localizado à esquerda ao ouvir um estímulo sonoro parecido com uma vocalização Phee ou o mecanismo (barra) localizado à direita ao ouvir um estímulo sonoro parecido com uma vocalização Trill para receber uma recompensa.
+
+Antes das sessões de treino, devem ser realizadas sessões de habituação. Nessas sessões, os animais são treinados a entrar na caixa operante, onde tem acesso a pedaços de marshmallow que são colocados nas barras, no local de entrega da recompensa, e na parede da caixa adjacente a esses locais. O tempo de
+permanência de cada animal dentro da caixa operante deve aumentar gradualmente em cada sessão de habituação, até uma sessão durar um determinado tempo limite. Após o período de habituação, devem ser iniciadas as sessões de treinamento. Na primeira etapa do treinamento, os animais são treinados a tocar
+em uma das duas barras de resposta para receber uma pequena quantidade de recompensa. Em cada tentativa, apenas uma das barras é projetada para o interior da caixa, e a recompensa é entregue manualmente aos animais.
